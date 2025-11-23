@@ -1,0 +1,24 @@
+[project]
+name = "homework16"
+version = "0.1.0"
+description = "QA Guru "
+authors = [
+    {name = "Vadim Tatarnikov"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = "^3.10"
+dependencies = [
+    "selenium==4.10.0",
+    "selene==1.0.2",
+    "pytest==8.4.2"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pylint==4.0.2"
+]
